@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the article."
+title: "WEAVER: Wasted-Energy Attribution via Execution-Graph Representations in LLM Multi-Agent Systems"
+type: software
+authors:
+  - family-names: Bahi
+    given-names: Abderaouf
+    email: a.bahi@univ-eltarf.dz
+    orcid: "https://orcid.org/0009-0003-7116-5080"
+    affiliation: "Computer Science and Applied Mathematics Laboratory (LIMA), Faculty of Science and Technology, Chadli Bendjedid University, El Tarf, Algeria"
+license: MIT
+version: 1.0.0
+date-released: 2026-12-23

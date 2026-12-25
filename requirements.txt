@@ -1,0 +1,11 @@
+# Python 3.13. Versions used for the results of the article.
+numpy==2.5.3
+scipy==1.18.1
+torch==2.16.0
+lightgbm==4.7.0
+scikit-learn==1.9.1
+tiktoken==0.14.0
+contourpy==1.4.0
+python-docx==1.2.0
+openpyxl==3.1.5
+pytest==9.1.1
